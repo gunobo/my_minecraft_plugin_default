@@ -1,0 +1,9 @@
+name: Treecut
+version: "1.2"
+main: treecut.Treecut
+api-version: "1.21"
+
+commands:
+  treecut:
+    description: 벌목 인챈트북 지급 명령어
+    aliases: [벌목, 벌목북,treecut] # /벌목 이라고 쳐도 작동합니다.
